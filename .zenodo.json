@@ -1,0 +1,33 @@
+{
+  "title": "Fraud Decision Lab: a reproducible benchmark of AI decision models vs XGBoost for payment-fraud ranking",
+  "description": "<p>A reproducible benchmark of AI decision models, a general-purpose LLM, a rules checklist and XGBoost for payment-fraud ranking. This archive is a snapshot of the benchmark code behind the published report.</p><p>Report: <a href=\"https://smartmobilehouse.com/research/fraud-decision-lab/\">https://smartmobilehouse.com/research/fraud-decision-lab/</a></p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Pietruszewski, Jerzy",
+      "affiliation": "Smart Mobile House"
+    }
+  ],
+  "keywords": [
+    "fraud detection",
+    "benchmark",
+    "xgboost",
+    "large language models",
+    "decision models"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://smartmobilehouse.com/research/fraud-decision-lab/",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "smart-mobile-house"
+    }
+  ]
+}
